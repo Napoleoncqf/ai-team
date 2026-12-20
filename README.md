@@ -28,11 +28,11 @@ Codex 会把完成任务所需的文本发给相应厂商。先确认材料可�
 | Gemini | `agy` | Antigravity 的 Google OAuth |
 | MiniMax | `mcode` | 国内 Token Plan，选择套餐支持的 MiniMax 模型 |
 
-在已登录相应 GitHub 账号的 Mac 上，首次安装可执行以下命令。已有同名技能时请先核对版本，避免覆盖本地修改。
+安装好 Git 后，在 Mac 终端运行以下命令即可首次安装，无需登录 GitHub。每位使用者都需要自己的 AI 会员账号。已有同名技能时请先核对版本，避免覆盖本地修改。
 
 ```sh
 mkdir -p "$HOME/.agents/skills"
-gh repo clone Napoleoncqf/ai-team "$HOME/.agents/skills/ai-team"
+git clone https://github.com/Napoleoncqf/ai-team.git "$HOME/.agents/skills/ai-team"
 mkdir -p "$HOME/.local/share/ai-team/checks"
 chmod 700 "$HOME/.local/share/ai-team" "$HOME/.local/share/ai-team/checks"
 python3 -m venv "$HOME/.local/share/ai-team/venv"
